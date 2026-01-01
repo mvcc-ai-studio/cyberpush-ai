@@ -1,0 +1,7 @@
+{
+  "name": "CyberPush AI",
+  "description": "Contador de flexões com IA usando visão computacional e estimativa de pose em tempo real.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
